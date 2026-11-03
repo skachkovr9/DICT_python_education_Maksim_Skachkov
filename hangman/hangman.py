@@ -8,7 +8,10 @@ words = ["python", "java", "javascript", "php"]
 
 secret = random.choice(words)
 
-guess = input("Guess a word: ")
+hint = secret[:3] + "-" * (len(secret) - 3)
+
+
+guess = input(f"Guess the word {hint}: ")
 
 
 
@@ -17,3 +20,4 @@ if guess == secret:
 
 else:
     print("You lost!")
+
